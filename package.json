@@ -22,7 +22,7 @@
     "@swc/core": "^1.7.26",
     "@tailwindcss/vite": "^4.0.0",
     "astro": "^7.1.6",
-    "astro-compress": "^2.0.5",
+    "astro-compress": "^2.4.4",
     "fuse.js": "^7.0.0",
     "github-slugger": "^2.0.0",
     "rehype-accessible-emojis": "^0.3.2",
